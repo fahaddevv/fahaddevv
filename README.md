@@ -43,12 +43,12 @@ Real products used by real customers, built end to end.
 
 E-commerce stores, marketing sites and ERP/CRM systems for brands in the UK, US and UAE.
 
-- 🛍️ **Biotell (UK)** · Shopify DTC storefront for a supplement and skincare brand
+- 🛍️ **[Biotell (UK)](https://biotell.com)** · Shopify store for a British vitamins, skincare and haircare brand
 - 🧢 **OneStopHipHop UK** · Shopify streetwear store selling to the UK and US
 - 👕 **Fashion brand store** · Shopify catalogue of 1,000+ products with collections, filters and SEO
 - 💄 **Beauty, haircare and supplement brands** · Shopify stores with custom Liquid themes, apps, speed and SEO work
 - 🌐 **Webflow** · responsive marketing website with CMS collections, animations and forms
-- 🐄 **Alawar Livestock** · full Odoo 17 ERP, CRM and website for a livestock trading business
+- 🐄 **[Alawar Livestock](https://alawarlivestock.com)** · full Odoo 17 ERP, CRM and e-commerce website (Arabic + English) for a UAE livestock trading company, with online payments and pickup booking
 - 🏥 **Odoo for healthcare** · custom Odoo modules and Python backend behind the Luminary Health portal
 
 ## 🔨 Currently building
