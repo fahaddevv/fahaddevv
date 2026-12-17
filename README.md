@@ -21,21 +21,35 @@ I build production SaaS platforms, healthcare portals and e-commerce systems, an
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
+![Webflow](https://img.shields.io/badge/Webflow-146EF5?style=flat&logo=webflow&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white)
 
 ## 🚀 Products I've shipped
 
 Real products used by real customers, built end to end.
 
-- 🎟️ **Loyalty SaaS platform** · multi-tenant loyalty system for 50+ businesses with Apple Wallet and Google Wallet passes, Stripe subscriptions and real-time points over WebSockets · *Next.js, NestJS, Prisma, PostgreSQL*
+- 🎟️ **[BeLoyal](https://beloyal.io)** · Dubai SaaS for digital loyalty cards (stamps, points, memberships) in Apple Wallet and Google Wallet: multi-tenant loyalty system for 50+ businesses with Apple Wallet and Google Wallet passes, Stripe subscriptions and real-time points over WebSockets · *Next.js, NestJS, Prisma, PostgreSQL*
 - 🏥 **Luminary Health** · HIPAA-compliant provider portal handling claims and referrals every month · *React, Redux, Python (Odoo), PostgreSQL*
 - 🏠 **CollateralQC** · AI mortgage appraisal QC: reads appraisal PDFs, runs QC rules and drafts feedback letters · *Flask, OpenAI, AWS Bedrock, Next.js*
 - 🛡️ **Liberty91** · AI threat intelligence platform with real-time alerting dashboards · *React, REST, WebSockets*
 - 🤝 **InfluencerHub** · SaaS booking and collaboration platform connecting brands with creators · *Node.js, Next.js, PostgreSQL, MongoDB, Stripe*
 - 💼 **[PalPlug](https://palplug.com)** · referral-based career platform with referral tracking and encrypted messaging · *Next.js, Node.js*
 - 💌 **[LastingLoves](https://lastingloves.com)** · digital legacy platform with end-to-end encryption and scheduled delivery · *React, Node.js, MongoDB*
-- 🐄 **Alawar Livestock** · full Odoo 17 ERP, CRM and website for a livestock trading business
 - 🩺 **WellWink** · chronic care, remote patient monitoring and telehealth features · *React, REST APIs*
 - 🛒 **[ecomorbit.in](https://ecomorbit.in)** · e-commerce website, 60% faster page loads after optimisation
+
+## 🛍️ Shopify, Webflow & Odoo
+
+E-commerce stores, marketing sites and ERP/CRM systems for brands in the UK, US and UAE.
+
+- 🛍️ **Biotell (UK)** · Shopify DTC storefront for a supplement and skincare brand
+- 🧢 **OneStopHipHop UK** · Shopify streetwear store selling to the UK and US
+- 👕 **Fashion brand store** · Shopify catalogue of 1,000+ products with collections, filters and SEO
+- 💄 **Beauty, haircare and supplement brands** · Shopify stores with custom Liquid themes, apps, speed and SEO work
+- 🌐 **Webflow** · responsive marketing website with CMS collections, animations and forms
+- 🐄 **Alawar Livestock** · full Odoo 17 ERP, CRM and website for a livestock trading business
+- 🏥 **Odoo for healthcare** · custom Odoo modules and Python backend behind the Luminary Health portal
 
 ## 🔨 Currently building
 
