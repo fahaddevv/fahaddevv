@@ -1,60 +1,80 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Fahad Nasir - Full Stack Developer & AI Engineer" />
+</p>
 
-# Fahad Nasir
+# Hi, I'm Fahad 👋
 
-### Full Stack Developer & AI Engineer · Dubai, UAE
+📍 **Dubai · Lahore** · 🧠 **Full Stack & AI Engineer** · 🏢 **Full Stack Developer at CodeHive**
 
-I build production web apps and AI features end to end: multi-tenant SaaS, healthcare portals, e-commerce, and LLM-powered tools.
+I build production SaaS platforms, healthcare portals and e-commerce systems, and lately a lot of AI: RAG pipelines, AI agents with tool calling, and LLM features that replace hours of manual work.
 
-<a href="https://www.linkedin.com/in/fahadnasirr/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:fahhaddev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-</div>
+## 🚀 Products I've shipped
 
----
+Real products used by real customers, built end to end.
 
-## About me
+- 🎟️ **Loyalty SaaS platform** · multi-tenant loyalty system for 50+ businesses with Apple Wallet and Google Wallet passes, Stripe subscriptions and real-time points over WebSockets · *Next.js, NestJS, Prisma, PostgreSQL*
+- 🏥 **Luminary Health** · HIPAA-compliant provider portal handling claims and referrals every month · *React, Redux, Python (Odoo), PostgreSQL*
+- 🏠 **CollateralQC** · AI mortgage appraisal QC: reads appraisal PDFs, runs QC rules and drafts feedback letters · *Flask, OpenAI, AWS Bedrock, Next.js*
+- 🛡️ **Liberty91** · AI threat intelligence platform with real-time alerting dashboards · *React, REST, WebSockets*
+- 🤝 **InfluencerHub** · SaaS booking and collaboration platform connecting brands with creators · *Node.js, Next.js, PostgreSQL, MongoDB, Stripe*
+- 💼 **[PalPlug](https://palplug.com)** · referral-based career platform with referral tracking and encrypted messaging · *Next.js, Node.js*
+- 💌 **[LastingLoves](https://lastingloves.com)** · digital legacy platform with end-to-end encryption and scheduled delivery · *React, Node.js, MongoDB*
+- 🐄 **Alawar Livestock** · full Odoo 17 ERP, CRM and website for a livestock trading business
+- 🩺 **WellWink** · chronic care, remote patient monitoring and telehealth features · *React, REST APIs*
+- 🛒 **[ecomorbit.in](https://ecomorbit.in)** · e-commerce website, 60% faster page loads after optimisation
 
-- 7+ years building web applications with **React, Next.js, TypeScript, Node.js and Python**
-- Currently a Full Stack Developer at **CodeHive, Dubai**, working on SaaS platforms, ERP/CRM systems and AI integrations
-- Recent focus: **RAG pipelines, AI agents with tool calling, and LLM features** using OpenAI, Claude, Gemini and AWS Bedrock
-- Comfortable owning a feature from requirements to production: architecture, APIs, UI, testing and CI/CD
+## 🔨 Currently building
 
-## What I've built
+- 📋 **AppraLint** · my own SaaS that checks US home appraisal reports (UAD 3.6 XML) before submission. Rule engine, readiness score out of 100, field-level fixes, team roles, audit logs and an optional LLM review · *Next.js, FastAPI, PostgreSQL, Docker*
+- 🏭 **Factory automation system** · MERN + PostgreSQL system for a pharmaceutical manufacturer: production, inventory and barcode tracking
+- 🤖 **AI agents & automations** · Claude and OpenAI agents with tool calling, plus n8n workflows for email, CRM and reporting
 
-| Project | What it is | Stack |
+## 📂 Open source
+
+| Repo | What it is | Stack |
 |---|---|---|
-| **AppraLint** | Multi-tenant SaaS that checks US home appraisal reports (UAD 3.6 XML) before submission, with a rule engine, readiness score and optional LLM review | Next.js, FastAPI, PostgreSQL, Docker |
-| **CollateralQC** | AI mortgage appraisal QC platform that reads appraisal PDFs, runs QC rules and drafts feedback letters | Python (Flask), OpenAI, AWS Bedrock, Next.js |
-| **Loyalty SaaS platform** | Multi-tenant loyalty system with Apple Wallet and Google Wallet passes and Stripe subscriptions | Next.js, NestJS, Prisma, PostgreSQL |
-| **Luminary Health** | HIPAA-compliant healthcare portal for claims and referrals | React, Redux, Python (Odoo), PostgreSQL |
-| **n8n email automation** | AI email workflow that reads, classifies and drafts replies automatically | n8n, OpenAI |
+| [n8n-email-automation](https://github.com/fahaddevv/n8n-email-automation) | AI email workflow that reads, classifies and drafts replies | n8n, OpenAI |
+| [core_multi_tenant_saas_module](https://github.com/fahaddevv/core_multi_tenant_saas_module) | Multi-tenant SaaS core with subdomain tenants, Google and Microsoft SSO, JWT sessions and a React admin dashboard | Node.js, Express, MongoDB, React, Redux |
+| [nestjs-redis-microservice](https://github.com/fahaddevv/nestjs-redis-microservice) | Two NestJS services talking over the Redis transport | NestJS, Redis |
+| [loyalty-system](https://github.com/fahaddevv/loyalty-system) | Loyalty and rewards platform front end | Next.js, Chakra UI |
+| [eCom-Orbit](https://github.com/fahaddevv/eCom-Orbit) | Cost management dashboard for e-commerce sellers | React, Node.js |
 
-## Tech stack
+## 📊 GitHub activity
 
-**Frontend:** React · Next.js · TypeScript · Redux Toolkit · TanStack Query · Tailwind CSS · Material UI
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=fahaddevv&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=github_dark" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahaddevv&layout=compact&hide_border=true&theme=github_dark" height="165" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=fahaddevv&hide_border=true&theme=github-dark-blue" height="165" alt="GitHub streak" />
+</p>
 
-**Backend:** Node.js · NestJS · Express · Python (FastAPI, Django, Flask) · REST · GraphQL · WebSockets
+## 🧭 What I'm doing
 
-**AI:** OpenAI · Claude · Gemini · AWS Bedrock · RAG · Vector databases · AI agents · n8n · Make · Zapier
+- Building AI features into real products: RAG search, document processing, agents with tool calling
+- Shipping SaaS end to end: architecture, APIs, UI, payments, CI/CD
+- Using Claude Code and Cursor daily to move from idea to production fast
+- Open to **Full Stack and AI Engineer** roles in Dubai or remote
 
-**Data & Cloud:** PostgreSQL · MySQL · MongoDB · Redis · Prisma · AWS · Docker · GitHub Actions · Vercel
+## 🤝 Connect with me
 
-**Platforms:** Odoo · Shopify · WordPress / WooCommerce · Stripe · Plaid
+LinkedIn is the best place to reach me for roles, projects or a chat about AI and SaaS.
 
-## GitHub stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=fahaddevv&show_icons=true&count_private=true&hide_border=true" height="160" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahaddevv&layout=compact&hide_border=true" height="160" alt="Top languages" />
-
-</div>
-
----
-
-<div align="center">
-
-Open to Full Stack and AI Engineer roles in Dubai or remote. Feel free to reach out on <a href="https://www.linkedin.com/in/fahadnasirr/">LinkedIn</a> or by <a href="mailto:fahhaddev@gmail.com">email</a>.
-
-</div>
+<p align="left">
+  <a href="https://www.linkedin.com/in/fahadnasirr/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:fahhaddev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
