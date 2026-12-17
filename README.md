@@ -39,16 +39,17 @@ Real products used by real customers, built end to end.
 - 🩺 **WellWink** · chronic care, remote patient monitoring and telehealth features · *React, REST APIs*
 - 🛒 **[ecomorbit.in](https://ecomorbit.in)** · e-commerce website, 60% faster page loads after optimisation
 
-## 🛍️ Shopify, Webflow & Odoo
+## 🛍️ Shopify, Webflow, Odoo & Salesforce
 
 E-commerce stores, marketing sites and ERP/CRM systems for brands in the UK, US and UAE.
 
 - 🛍️ **[Biotell (UK)](https://biotell.com)** · Shopify store for a British vitamins, skincare and haircare brand
-- 🧢 **OneStopHipHop UK** · Shopify streetwear store selling to the UK and US
+- 🧢 **[OneStopHipHop UK](https://www.onestophiphop.co.uk)** · Shopify store for authentic hip hop clothing and streetwear
 - 👕 **Fashion brand store** · Shopify catalogue of 1,000+ products with collections, filters and SEO
 - 💄 **Beauty, haircare and supplement brands** · Shopify stores with custom Liquid themes, apps, speed and SEO work
 - 🌐 **Webflow** · responsive marketing website with CMS collections, animations and forms
 - 🐄 **[Alawar Livestock](https://alawarlivestock.com)** · full Odoo 17 ERP, CRM and e-commerce website (Arabic + English) for a UAE livestock trading company, with online payments and pickup booking
+- 🏠 **GG Properties** · Salesforce Sales Cloud CRM for a real estate company: Apex triggers, LWC property search and web-form lead capture over REST
 - 🏥 **Odoo for healthcare** · custom Odoo modules and Python backend behind the Luminary Health portal
 
 ## 🔨 Currently building
