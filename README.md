@@ -1,97 +1,60 @@
 <div align="center">
 
-# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> Fahad Nasir
+# Fahad Nasir
 
-### Full Stack Developer | 7+ Years of Experience | Problem Solver | Code Enthusiast
+### Full Stack Developer & AI Engineer · Dubai, UAE
 
-<a href="https://www.linkedin.com/in/fahadnasirr/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahhadnasir@gmail.com)
-<a href="https://wa.me/971554799130" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+I build production web apps and AI features end to end: multi-tenant SaaS, healthcare portals, e-commerce, and LLM-powered tools.
 
----
+<a href="https://www.linkedin.com/in/fahadnasirr/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:fahhaddev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> About Me
-
-```bash
-> Passionate about building elegant solutions to complex problems.
-> Constantly learning, coding, and pushing boundaries.
-> Turning coffee into code, one commit at a time.
-```
-
-- 💼 **7+ years** of experience in software development
-- 🔭 Currently working on **innovative projects** that challenge the status quo
-- 🌱 Learning **cutting-edge technologies** and best practices
-- 👯 Looking to collaborate on **open-source projects**
-- 💬 Ask me about **MERN stack**, **React.js**, **Next.js**, **Node.js**, or **full-stack development**
-- ⚡ Fun fact: I believe the best code is code that doesn't exist
-
 ---
 
-## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30px"> Tech Stack & Tools
+## About me
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+- 7+ years building web applications with **React, Next.js, TypeScript, Node.js and Python**
+- Currently a Full Stack Developer at **CodeHive, Dubai**, working on SaaS platforms, ERP/CRM systems and AI integrations
+- Recent focus: **RAG pipelines, AI agents with tool calling, and LLM features** using OpenAI, Claude, Gemini and AWS Bedrock
+- Comfortable owning a feature from requirements to production: architecture, APIs, UI, testing and CI/CD
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+## What I've built
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+| Project | What it is | Stack |
+|---|---|---|
+| **AppraLint** | Multi-tenant SaaS that checks US home appraisal reports (UAD 3.6 XML) before submission, with a rule engine, readiness score and optional LLM review | Next.js, FastAPI, PostgreSQL, Docker |
+| **CollateralQC** | AI mortgage appraisal QC platform that reads appraisal PDFs, runs QC rules and drafts feedback letters | Python (Flask), OpenAI, AWS Bedrock, Next.js |
+| **Loyalty SaaS platform** | Multi-tenant loyalty system with Apple Wallet and Google Wallet passes and Stripe subscriptions | Next.js, NestJS, Prisma, PostgreSQL |
+| **Luminary Health** | HIPAA-compliant healthcare portal for claims and referrals | React, Redux, Python (Odoo), PostgreSQL |
+| **n8n email automation** | AI email workflow that reads, classifies and drafts replies automatically | n8n, OpenAI |
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Namecheap](https://img.shields.io/badge/Namecheap-DE3723?style=for-the-badge&logo=namecheap&logoColor=white)
+## Tech stack
 
-### Testing & Tools
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+**Frontend:** React · Next.js · TypeScript · Redux Toolkit · TanStack Query · Tailwind CSS · Material UI
 
-### APIs & Integrations
-![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=stripe&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![Apple Wallet](https://img.shields.io/badge/Apple_Wallet-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Google Wallet](https://img.shields.io/badge/Google_Wallet-4285F4?style=for-the-badge&logo=google&logoColor=white)
+**Backend:** Node.js · NestJS · Express · Python (FastAPI, Django, Flask) · REST · GraphQL · WebSockets
 
----
+**AI:** OpenAI · Claude · Gemini · AWS Bedrock · RAG · Vector databases · AI agents · n8n · Make · Zapier
 
+**Data & Cloud:** PostgreSQL · MySQL · MongoDB · Redis · Prisma · AWS · Docker · GitHub Actions · Vercel
 
+**Platforms:** Odoo · Shopify · WordPress / WooCommerce · Stripe · Plaid
 
-
-
-
+## GitHub stats
 
 <div align="center">
 
-**Made with ❤️ and lots of ☕**
-
-*"Code is like humor. When you have to explain it, it's bad."*
+<img src="https://github-readme-stats.vercel.app/api?username=fahaddevv&show_icons=true&count_private=true&hide_border=true" height="160" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahaddevv&layout=compact&hide_border=true" height="160" alt="Top languages" />
 
 </div>
 
+---
+
+<div align="center">
+
+Open to Full Stack and AI Engineer roles in Dubai or remote. Feel free to reach out on <a href="https://www.linkedin.com/in/fahadnasirr/">LinkedIn</a> or by <a href="mailto:fahhaddev@gmail.com">email</a>.
+
+</div>
